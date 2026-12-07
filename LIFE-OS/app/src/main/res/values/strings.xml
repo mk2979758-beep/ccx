@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LIFE OS</string>
+    <string name="accessibility_desc">LIFE OS Focus Guard only checks which app is opened while a focus session you started is running. If it is one of the apps you chose, a focus screen is shown. It does not read screen content, passwords or messages, and nothing leaves your phone.</string>
+</resources>
